@@ -73,7 +73,7 @@ This project helped me understand:
 - Basic error handling for invalid input
 
 ## Author
-**Manjunatha**
+**KISHOR KUMAR DS**
 B.Tech – Information Science & Engineering
 Python Developer | Machine Learning Enthusiast
 
